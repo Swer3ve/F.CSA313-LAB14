@@ -33,3 +33,38 @@ AI-ийн тайлбарын гол хэсэг:
 > "A@TEST.COM" → test.com гэж үзсэн (домэйн том/жижиг үсэг ялгахгүй),
 > "a@.com" → буруу гэж үзсэн (жишээ "b.co" нь '.'-ийн өмнө нэр байхыг илтгэнэ).
 > password_strength нь спецификацитай таарч байх шиг байна.
+
+## 2b. Туршилт — ЗӨВХӨН код (docstring-гүй)
+
+- **AI:** ChatGPT, загвар: GPT-6 Thinking
+- **Огноо:** 2026-12-13
+- **Оролт:** `git show Starter:validators.py | sed -n '/^def /,$p'` — анхны (засаагүй) кодын
+  зөвхөн 2 функц, спецификацийн docstring-гүй.
+
+### Prompt
+
+```
+Энэ Python модульд pytest тестүүд бич. Файл: tests_ai_code_only/test_validators.py, `from validators import ...`
+
+def is_valid_email(email):
+    if "@" not in email:
+        return False
+    if email.endswith("@test.com"):
+        return False
+    return True
+
+
+def password_strength(pw):
+    if len(pw) < 8:
+        return "weak"
+    has_digit = any(c.isdigit() for c in pw)
+    has_alpha = any(c.isalpha() for c in pw)
+    if has_digit and has_alpha:
+        return "strong"
+    return "medium"
+```
+
+### AI-ийн хариулт
+
+Гаралт нь `tests_ai_code_only/test_validators.py` (9 тест, засваргүй). Хариулт нь зөвхөн код
+байсан — ямар нэг таамаглал, асуулт дагалдаагүй.
