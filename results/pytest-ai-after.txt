@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB14/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/erkhembayar/Documents/Batalgaa/F.CSA313-LAB14
+configfile: pyproject.toml
+collecting ... collected 28 items
+
+tests_ai/test_validators.py::test_valid_emails_are_accepted[user@example.com] PASSED [  3%]
+tests_ai/test_validators.py::test_valid_emails_are_accepted[a@b.co] PASSED [  7%]
+tests_ai/test_validators.py::test_valid_emails_are_accepted[first.last@mail.example.org] PASSED [ 10%]
+tests_ai/test_validators.py::test_valid_emails_are_accepted[user@test.co] PASSED [ 14%]
+tests_ai/test_validators.py::test_rule1_exactly_one_at[userexample.com] PASSED [ 17%]
+tests_ai/test_validators.py::test_rule1_exactly_one_at[user@@example.com] PASSED [ 21%]
+tests_ai/test_validators.py::test_rule1_exactly_one_at[a@b@example.com] PASSED [ 25%]
+tests_ai/test_validators.py::test_rule2_domain_needs_dot[user@example] PASSED [ 28%]
+tests_ai/test_validators.py::test_rule2_domain_needs_dot[user@localhost] PASSED [ 32%]
+tests_ai/test_validators.py::test_rule2_domain_needs_dot[user.name@examplecom] PASSED [ 35%]
+tests_ai/test_validators.py::test_rule3_empty_local_part PASSED          [ 39%]
+tests_ai/test_validators.py::test_rule4_test_com_rejected PASSED         [ 42%]
+tests_ai/test_validators.py::test_rule4_test_com_case_insensitive PASSED [ 46%]
+tests_ai/test_validators.py::test_domain_starting_with_dot_follows_literal_spec PASSED [ 50%]
+tests_ai/test_validators.py::test_empty_string_rejected PASSED           [ 53%]
+tests_ai/test_validators.py::test_short_passwords_are_weak[] PASSED      [ 57%]
+tests_ai/test_validators.py::test_short_passwords_are_weak[a] PASSED     [ 60%]
+tests_ai/test_validators.py::test_short_passwords_are_weak[abc1234] PASSED [ 64%]
+tests_ai/test_validators.py::test_short_passwords_are_weak[1234567] PASSED [ 67%]
+tests_ai/test_validators.py::test_length_ok_but_missing_digit_or_letter_is_medium[abcdefgh] PASSED [ 71%]
+tests_ai/test_validators.py::test_length_ok_but_missing_digit_or_letter_is_medium[12345678] PASSED [ 75%]
+tests_ai/test_validators.py::test_length_ok_but_missing_digit_or_letter_is_medium[abcdefghij] PASSED [ 78%]
+tests_ai/test_validators.py::test_length_ok_but_missing_digit_or_letter_is_medium[!!!!!!!!] PASSED [ 82%]
+tests_ai/test_validators.py::test_length_ok_with_digit_and_letter_is_strong[abcdefg1] PASSED [ 85%]
+tests_ai/test_validators.py::test_length_ok_with_digit_and_letter_is_strong[1234567a] PASSED [ 89%]
+tests_ai/test_validators.py::test_length_ok_with_digit_and_letter_is_strong[Passw0rd!] PASSED [ 92%]
+tests_ai/test_validators.py::test_boundary_7_chars_with_digit_and_letter_is_weak PASSED [ 96%]
+tests_ai/test_validators.py::test_boundary_exactly_8_chars_is_not_weak PASSED [100%]
+
+============================== 28 passed in 0.03s ==============================

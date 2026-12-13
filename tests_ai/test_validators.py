@@ -54,9 +54,10 @@ def test_rule4_test_com_case_insensitive():
     assert is_valid_email("A@TEST.COM") is False
 
 
-def test_domain_starting_with_dot_rejected():
-    # "b.co г.м" гэсэн жишээний дагуу '.'-ийн өмнө домэйн нэр байх ёстой
-    assert is_valid_email("a@.com") is False
+def test_domain_starting_with_dot_follows_literal_spec():
+    # Засвар (оюутан): спецификаци зөвхөн "дор хаяж нэг '.'" гэдэг; "b.co" нь
+    # жишээ, дүрэм биш. "a@.com" үгчлэн хангана → True (AI хатуу тайлбар зохиосон).
+    assert is_valid_email("a@.com") is True
 
 
 def test_empty_string_rejected():
