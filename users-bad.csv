@@ -1,0 +1,22 @@
+name,email,age,country,role
+Dorj Bayanmunkh,DORJ.BAYANMUNKH@example.com,34,Mongolia,admin
+Elena Varga,elena.vargaexample.com,28,Hungary,editor
+Kenji Morimoto,kenji.morimoto@example.com,41,,viewer
+Amara Okafor,amara.okafor@example.com,200,Nigeria,editor
+Lucas Ferreira,lucas.ferreira@example.com,0,Brazil,viewer
+Saule Abenova,saule.abenova@example.com,30,Kazakhstan,admin
+Tomas Novak,tomas.novak@example.com,abc,Czechia,viewer
+Priya Raman,priya.raman@example.com,29,India,editor
+Oyuun Ganbold,oyuun.ganbold@example.com,22,Mongolia,viewer
+Henrik Lund,henrik.lund@example.com,45,Norway,admin
+Mei Lin Chou,mei.chou@example.com,33,Taiwan,editor
+Ahmed Haddad,ahmed.haddad@example.com,39,Jordan,viewer
+Sofia Rossi,dorj.bayanmunkh@example.com,27,Italy,viewer
+Batbold Tserendorj,batbold.tserendorj@example.com
+Ingrid Kowalski,ingrid.kowalski@example.com,31,Poland,viewer
+Diego Alvarez,diego.alvarez@example.com,36,Mexico,admin
+Hana Suzuki,hana.suzuki@example.com,24,Japan,viewer
+Kwame Mensah,kwame.mensah@example.com,44,Ghana,editor
+Laura Schmidt,laura.schmidt@example.com,38,Germany,viewer
+Arman Petrosyan,arman.petrosyan@example.com,26,Armenia,editor
+Test User,test.user@example.com,30,Mongolia,viewer
